@@ -21,16 +21,14 @@ export default function ProductList() {
         {sabadContex.products.map((pro) => (
           <div
             key={pro.id}
-            className="bg-white w-full px-2 py-4 rounded-lg mb-20"
+            className="bg-white w-full px-2 py-4 rounded-lg mb-20 relative"
           >
             <div className="w-1/2 block mx-auto my-0">
               <Image src={pro.image} alt="nokia" />
             </div>
 
             <div className="mt-4 font-bold">
-              <Link href={`/products/${pro.id}`}>
-                <h3>{pro.name}</h3>
-              </Link>
+              <h3>{pro.name}</h3>
             </div>
             <div className="flex justify-between bg-white my-2">
               <p className="font-bold">
@@ -42,6 +40,12 @@ export default function ProductList() {
                 className="bi bi-plus-circle-fill text-2xl text-emerald-800 hover:text-amber-600 transition duration-200 ease cursor-pointer"
               ></i>
             </div>
+            <Link
+              className="absolute top-0 right-0 bottom-0 left-0"
+              href={`/products/${pro.id}`}
+            >
+              {" "}
+            </Link>
           </div>
         ))}
       </article>

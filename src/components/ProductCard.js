@@ -14,15 +14,15 @@ export default function ProductCard({ product }) {
   }
 
   return (
-    <div className="bg-white w-full px-2 py-4 rounded-lg mb-20 text-cyan-900">
+    <div className="bg-white w-full px-2 py-4 rounded-lg mb-20 text-cyan-900 relative">
       <div className="w-1/2 block mx-auto my-0">
         <Image src={product.image} alt="nokia" />
       </div>
 
       <div className="my-2 font-bold">
-        <Link href={`/products/${product.id}`} key={product.id}>
+        
           <h3>{product.name}</h3>
-        </Link>
+       
       </div>
       <div className="flex justify-between bg-white mb-2">
         <p className="font-bold">
@@ -34,6 +34,7 @@ export default function ProductCard({ product }) {
           className="bi bi-plus-circle-fill text-2xl text-emerald-800 hover:text-amber-600 transition duration-200 ease cursor-pointer"
         ></i>
       </div>
+      <Link className="absolute top-0 right-0 bottom-0 left-0" href={`/products/${product.id}`} key={product.id}> </Link>
     </div>
   );
 }
