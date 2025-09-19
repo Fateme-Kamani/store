@@ -20,9 +20,9 @@ export default function ProductCard({ product }) {
       </div>
 
       <div className="my-2 font-bold">
-        
+        <Link href={`/products/${product.id}`} key={product.id}>
           <h3>{product.name}</h3>
-       
+        </Link>
       </div>
       <div className="flex justify-between bg-white mb-2">
         <p className="font-bold">
@@ -34,7 +34,6 @@ export default function ProductCard({ product }) {
           className="bi bi-plus-circle-fill text-2xl text-emerald-800 hover:text-amber-600 transition duration-200 ease cursor-pointer"
         ></i>
       </div>
-      <Link className="absolute top-0 right-0 bottom-0 left-0" href={`/products/${product.id}`} key={product.id}> </Link>
     </div>
   );
 }
