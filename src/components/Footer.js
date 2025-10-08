@@ -38,7 +38,7 @@ export default function Footer() {
         </li>
       </ul>
 
-      <div className="">
+      <div>
         <button onClick={handleShowCart}>
           <div className="bg-amber-600 px-5 py-4 rounded-full flex justify-center items-center absolute left-1/2 bottom-4 transform translate-x-[-50%] cursor-pointer">
             <i className="bi bi-bag text-white text-xl"></i>

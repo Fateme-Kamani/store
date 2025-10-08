@@ -23,7 +23,7 @@ export default function Cart() {
 
   return (
     <Modal open={userProgressCtx.progress === "cart"} onClose={handleCloseCart}>
-      <div className="h-3/4">
+      <div className="h-full flex flex-col justify-between">
         <div className="flex justify-between items-center mb-4">
           <h2 className="font-bold text-sm lg:text-lg">
             {currencyFormatter.format(basket.cart.length)} محصول در سبد خرید{" "}
@@ -41,7 +41,7 @@ export default function Cart() {
               {basket.cart.map((cart) => (
                 <div className="p-4 rounded-lg" key={cart.id}>
                   <div className="flex ">
-                    <div className="w-full flex flex-col justify-between   items-start p-2">
+                    <div className="w-full flex flex-col justify-between  items-start p-2">
                       <p className=" w-full">{cart.name}</p>
                       <div className="flex justify-between w-full">
                         <p className="">
